@@ -1,0 +1,19 @@
+_base_: data.yaml
+experiment_name: classifier_cnn
+seed: 42
+model:
+  arch: cnn
+  num_classes: 7
+train:
+  epochs: 25
+  lr: 0.001
+  weight_decay: 0.0001
+  class_weighting: true
+  label_smoothing: 0.0
+  amp: true
+  grad_clip: 1.0
+  log_every: 100
+  max_train_batches: null
+  max_val_batches: null
+output:
+  checkpoint: checkpoints/classifier_cnn.pt

@@ -1,0 +1,27 @@
+_base_: data.yaml
+experiment_name: classifier_resnet
+seed: 42
+data:
+  batch_size: 16
+model:
+  arch: resnet18
+  num_classes: 7
+  pretrained: true
+  freeze_backbone: false
+  input_size: 64
+  imagenet_size: 224
+  normalize_input: true
+train:
+  epochs: 15
+  lr: 0.001
+  backbone_lr_scale: 0.1
+  weight_decay: 0.0001
+  class_weighting: true
+  label_smoothing: 0.0
+  amp: true
+  grad_clip: 1.0
+  log_every: 100
+  max_train_batches: null
+  max_val_batches: null
+output:
+  checkpoint: checkpoints/classifier_resnet.pt

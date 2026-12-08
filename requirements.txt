@@ -1,0 +1,15 @@
+# Pinned direct dependencies. Install with:
+#   python -m pip install -r requirements.txt
+# torch/torchvision wheels must match the local CUDA build; the versions below
+# are the ones the project was developed against (CUDA 12.6 wheels).
+torch==2.14.1
+torchvision==0.29.1
+numpy==2.5.4
+Pillow==13.0.0
+PyYAML==6.0.4
+matplotlib==3.11.2
+tqdm==4.70.1
+scikit-learn==1.9.1
+torchmetrics==1.9.0
+lpips==0.1.4
+diffusers==0.43.0
