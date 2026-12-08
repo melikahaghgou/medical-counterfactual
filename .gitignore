@@ -1,0 +1,59 @@
+# Dataset (HAM10000, ~7 GB)
+data/
+
+# Virtual environments
+.venv/
+.venv_windows/
+venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Model checkpoints and large binaries
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.h5
+*.hdf5
+*.safetensors
+*.bin
+*.pkl
+*.joblib
+
+# Generated artifacts / outputs
+generated_samples*.png
+outputs/
+results/
+checkpoints/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+*.Zone.Identifier
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
